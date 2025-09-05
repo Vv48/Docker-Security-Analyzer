@@ -1,0 +1,12 @@
+eel==0.16.0
+docker==7.1.0
+pathlib2==2.3.7
+typing-extensions==4.8.0
+pypiwin32==223
+requests[socks]==2.32.5
+paramiko==4.0.0
+bcrypt==4.3.0
+cryptography==45.0.7
+pynacl==1.5.0
+invoke==2.2.0
+pywin32==311

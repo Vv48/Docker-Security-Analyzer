@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+docker_security_venv/
+
+# Eel cache
+/web/eel.js
+
+# Reports (if you create them locally)
+reports/
+*.html
+*.pdf
+
+# IDE files
+.idea/
+.vscode/
