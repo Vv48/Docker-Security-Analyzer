@@ -10,7 +10,7 @@ docker_security_venv/
 
 # Reports (if you create them locally)
 reports/
-*.html
+
 *.pdf
 
 # IDE files
